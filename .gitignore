@@ -1,0 +1,19 @@
+# Go
+bin/
+vendor/
+*.exe
+*.test
+*.out
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Docker
+*.tar
+
+# Helm / Charts build artefakty
+charts/**/.cr-release-packages/
+charts/**/charts/
+charts/**/tmp/
